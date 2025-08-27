@@ -1,0 +1,9 @@
+# Metadatos Dimensions
+*.mvd
+*.sid
+*.bak
+.dm/
+
+# Archivos temporales
+*.log
+*.tmp
